@@ -119,26 +119,26 @@ tools time the whole tree. `_p` variants also register every level.
 <!-- PPA-TABLE:BEGIN -->
 | Config | Parameters | Vivado LUT | Vivado FF | Vivado Fmax (MHz) | Agilex 3 ALM | Agilex 3 FF | Agilex 3 Fmax (MHz) | ASAP7 area (µm²) | ASAP7 Fmax (MHz) | ASAP7 power (µW) |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| `add_16x1_behavioral_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_16x1_wallace_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_16x1_dadda_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_64x1_behavioral_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_64x1_wallace_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_64x1_dadda_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_256x1_behavioral_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_256x1_wallace_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_256x1_dadda_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_8x8_behavioral_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_8x8_wallace_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_8x8_dadda_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_16x16_behavioral_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_16x16_wallace_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_16x16_dadda_r` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_256x1_wallace_p` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `add_16x16_wallace_p` | (defaults) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| `add_16x1_behavioral_r` | (defaults) | 20 | 5 | 563 | 25 | 5 | 307 | 4.7 | 3,125 | 26.8 |
+| `add_16x1_wallace_r` | (defaults) | 19 | 5 | 563 | 24 | 5 | 270 | 5.8 | 2,813 | 30.1 |
+| `add_16x1_dadda_r` | (defaults) | 18 | 5 | 563 | 27 | 5 | 304 | 6.5 | 2,004 | 36.5 |
+| `add_64x1_behavioral_r` | (defaults) | 78 | 7 | 550 | 97 | 7 | 277 | 15.8 | 2,031 | 96.3 |
+| `add_64x1_wallace_r` | (defaults) | 76 | 7 | 563 | 97 | 15 | 213 | 23.8 | 2,001 | 140.3 |
+| `add_64x1_dadda_r` | (defaults) | 82 | 7 | 507 | 100 | 7 | 267 | 31.5 | 2,001 | 180.2 |
+| `add_256x1_behavioral_r` | (defaults) | 318 | 9 | 395 | 393 | 13 | 185 | 89.7 | 1,860 | 529.2 |
+| `add_256x1_wallace_r` | (defaults) | 347 | 9 | 414 | 366 | 25 | 193 | 102.3 | 2,000 | 558.2 |
+| `add_256x1_dadda_r` | (defaults) | 389 | 9 | 379 | 370 | 23 | 207 | 132.4 | 1,510 | 825.8 |
+| `add_8x8_behavioral_r` | (defaults) | 38 | 11 | 505 | 74 | 11 | 294 | 16.3 | 2,016 | 101.2 |
+| `add_8x8_wallace_r` | (defaults) | 59 | 11 | 563 | 91 | 31 | 229 | 22.9 | 2,024 | 119.4 |
+| `add_8x8_dadda_r` | (defaults) | 60 | 11 | 563 | 83 | 11 | 273 | 24.9 | 2,007 | 126.6 |
+| `add_16x16_behavioral_r` | (defaults) | 144 | 20 | 367 | 277 | 20 | 207 | 71.0 | 2,013 | 453.1 |
+| `add_16x16_wallace_r` | (defaults) | 273 | 20 | 472 | 360 | 57 | 182 | 104.3 | 2,004 | 557.1 |
+| `add_16x16_dadda_r` | (defaults) | 262 | 20 | 470 | 345 | 20 | 205 | 104.1 | 2,003 | 558.3 |
+| `add_256x1_wallace_p` | (defaults) | 267 (6 as RAM) | 529 | 492 | 393 | 551 | 324 | 239.1 | 5,402 | 2,028.6 |
+| `add_16x16_wallace_p` | (defaults) | 276 (3 as RAM) | 563 | 492 | 404 | 574 | 317 | 249.9 | 2,003 | 2,083.4 |
 
-- **Vivado**: Vivado, part `xczu7ev-ffvc1156-2-e`, out-of-context, placed and routed. Fmax = 1 / (clock period − WNS), capped by the clock pulse-width limit.
-- **Agilex 3**: Quartus Prime Pro, part `Agilex 3`, all ports except the clock as virtual pins, restricted Fmax from the timing analyzer.
+- **Vivado**: Vivado 2025.2, part `xczu7ev-ffvc1156-2-e`, out-of-context, placed and routed. Fmax = 1 / (clock period − WNS), capped by the clock pulse-width limit.
+- **Agilex 3**: Quartus Pro 26.1.0 Build 110, part `A3CU135BB23CE6S`, all ports except the clock as virtual pins, restricted Fmax from the timing analyzer.
 - **ASAP7**: Design Compiler `compile_ultra`, ASAP7 7.5T RVT TT 0.7V 25C predictive 7 nm library. Synthesis only (no placement or wires), so the Fmax is optimistic. Power uses the tool's default switching activity, so treat it as a relative figure.
 - n/a means the run is missing or failed. Raw reports stay on the VM; the CSV files are in [`ppa/results/`](ppa/results/).
 <!-- PPA-TABLE:END -->

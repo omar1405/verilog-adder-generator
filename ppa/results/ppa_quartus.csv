@@ -1,0 +1,18 @@
+config,part,tool,clock_ns,alm,ff,ram_blocks,ram_bits,dsp,fmax_mhz,restricted_fmax_mhz
+add_16x16_behavioral_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,277,20,0,0,0,207.43,207.43
+add_16x16_dadda_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,345,20,0,0,0,204.62,204.62
+add_16x16_wallace_p,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,404,574,0,0,0,316.86,316.86
+add_16x16_wallace_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,360,57,0,0,0,181.62,181.62
+add_16x1_behavioral_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,25,5,0,0,0,307.22,307.22
+add_16x1_dadda_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,27,5,0,0,0,304.41,304.41
+add_16x1_wallace_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,24,5,0,0,0,269.98,269.98
+add_256x1_behavioral_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,393,13,0,0,0,184.91,184.91
+add_256x1_dadda_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,370,23,0,0,0,206.74,206.74
+add_256x1_wallace_p,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,393,551,0,0,0,324.25,324.25
+add_256x1_wallace_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,366,25,0,0,0,193.31,193.31
+add_64x1_behavioral_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,97,7,0,0,0,276.63,276.63
+add_64x1_dadda_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,100,7,0,0,0,266.95,266.95
+add_64x1_wallace_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,97,15,0,0,0,213.17,213.17
+add_8x8_behavioral_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,74,11,0,0,0,293.6,293.6
+add_8x8_dadda_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,83,11,0,0,0,273.37,273.37
+add_8x8_wallace_r,A3CU135BB23CE6S,Quartus Pro 26.1.0 Build 110,3.0,91,31,0,0,0,229.2,229.2
