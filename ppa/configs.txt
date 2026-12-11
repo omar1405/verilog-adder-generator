@@ -1,0 +1,18 @@
+# NAME TOP FPGA_CLK_NS ASIC_CLK_NS PARAMS
+add_16x1_behavioral_r add_16x1_behavioral_r 3.0 0.5 -
+add_16x1_wallace_r add_16x1_wallace_r 3.0 0.5 -
+add_16x1_dadda_r add_16x1_dadda_r 3.0 0.5 -
+add_64x1_behavioral_r add_64x1_behavioral_r 3.0 0.5 -
+add_64x1_wallace_r add_64x1_wallace_r 3.0 0.5 -
+add_64x1_dadda_r add_64x1_dadda_r 3.0 0.5 -
+add_256x1_behavioral_r add_256x1_behavioral_r 3.0 0.5 -
+add_256x1_wallace_r add_256x1_wallace_r 3.0 0.5 -
+add_256x1_dadda_r add_256x1_dadda_r 3.0 0.5 -
+add_8x8_behavioral_r add_8x8_behavioral_r 3.0 0.5 -
+add_8x8_wallace_r add_8x8_wallace_r 3.0 0.5 -
+add_8x8_dadda_r add_8x8_dadda_r 3.0 0.5 -
+add_16x16_behavioral_r add_16x16_behavioral_r 3.0 0.5 -
+add_16x16_wallace_r add_16x16_wallace_r 3.0 0.5 -
+add_16x16_dadda_r add_16x16_dadda_r 3.0 0.5 -
+add_256x1_wallace_p add_256x1_wallace_p 3.0 0.5 -
+add_16x16_wallace_p add_16x16_wallace_p 3.0 0.5 -

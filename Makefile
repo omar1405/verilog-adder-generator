@@ -1,26 +1,26 @@
-all: clean test_all
-gen_adder: 	AdderGenerator.py
-	python3 AdderGenerator.py
+# verilog-adder-generator: tests, an example design, figures and PPA report.
+# Needs python3 with pytest and matplotlib, and iverilog/vvp to simulate.
+# On Windows use: make PY=python
 
-tb_file:	 	gen_adder.v tb_file_gen.py
-	python3 tb_file_gen.py
+PY ?= python3
 
-tb_gen_adder: gen_adder.v tb_file tb_AdderGenerator.py
-	python3 tb_AdderGenerator.py
+.PHONY: all test example heap ppa-variants ppa-report clean
+all: test
 
-vsim:= /home/omarvm/intelFPGA/19.1/modelsim_ase/bin/vsim
+test:            ## pytest: tree arithmetic, Dadda heights, generated Verilog in Icarus
+	$(PY) -m pytest -q tests
 
-create: gen_adder tb_file tb_gen_adder
+example:         ## generate and simulate a pipelined 8 x 8-bit Dadda adder
+	$(PY) -m addergen -n 8 -w 8 -a dadda --pipeline --out-reg --sim
 
-dofile: 
-	$(vsim) -do all.do
+heap:            ## docs/img/heap_8x8.png and the counter table
+	$(PY) scripts/plot_heap.py
 
-wave:
-	$(vsim) -do waverecover.do
+ppa-variants:    ## regenerate and simulate ppa/generated/*.v
+	$(PY) scripts/gen_ppa_variants.py --sim
 
-test_all: create dofile
+ppa-report:      ## README table and docs/img/ppa.png from ppa/results/*.csv
+	$(PY) scripts/ppa_report.py
 
 clean:
-	rm -rf *.v
-	rm -rf tb_file
-	# $(clear)
+	rm -rf build

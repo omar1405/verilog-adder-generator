@@ -1,0 +1,17 @@
+ppa/generated/add_16x1_behavioral_r.v
+ppa/generated/add_16x1_wallace_r.v
+ppa/generated/add_16x1_dadda_r.v
+ppa/generated/add_64x1_behavioral_r.v
+ppa/generated/add_64x1_wallace_r.v
+ppa/generated/add_64x1_dadda_r.v
+ppa/generated/add_256x1_behavioral_r.v
+ppa/generated/add_256x1_wallace_r.v
+ppa/generated/add_256x1_dadda_r.v
+ppa/generated/add_8x8_behavioral_r.v
+ppa/generated/add_8x8_wallace_r.v
+ppa/generated/add_8x8_dadda_r.v
+ppa/generated/add_16x16_behavioral_r.v
+ppa/generated/add_16x16_wallace_r.v
+ppa/generated/add_16x16_dadda_r.v
+ppa/generated/add_256x1_wallace_p.v
+ppa/generated/add_16x16_wallace_p.v
